@@ -1,10 +1,10 @@
 Códigos de referencia utilizados:
 
-Quicksort:
+Quicksort:https://www.geeksforgeeks.org/quick-sort/ 
 
-Insertionsort:
+Insertionsort: https://www.geeksforgeeks.org/insertion-sort/
 
-Selectionsprt:
+Selectionsort: https://www.geeksforgeeks.org/selection-sort/
 
 
 
